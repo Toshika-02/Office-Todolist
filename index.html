@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office ToDoList</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">📌 Office ToDoList</h1>
+  <p class="subtitle">Organize daily office tasks with priorities & deadlines</p>
+
+  <div class="container">
+    <!-- Documentation -->
+    <div class="task-section" id="documentation">
+      <h2>Work</h2>
+      <form class="task-form" data-section="documentation">
+        <input type="text" placeholder="Task name" required>
+        <input type="text" placeholder="Short description">
+        <select>
+          <option value="High">High Priority</option>
+          <option value="Medium">Medium Priority</option>
+          <option value="Low">Low Priority</option>
+        </select>
+        <input type="date" required>
+        <button type="submit">Add Task</button>
+      </form>
+      <ul class="task-list"></ul>
+    </div>
+
+    <!-- Team Work -->
+    <div class="task-section" id="teamwork">
+      <h2>Team Work</h2>
+      <form class="task-form" data-section="teamwork">
+        <input type="text" placeholder="Task name" required>
+        <input type="text" placeholder="Short description">
+        <select>
+          <option value="High">High Priority</option>
+          <option value="Medium">Medium Priority</option>
+          <option value="Low">Low Priority</option>
+        </select>
+        <input type="date" required>
+        <button type="submit">Add Task</button>
+      </form>
+      <ul class="task-list"></ul>
+    </div>
+
+    <!-- Deadline -->
+    <div class="task-section" id="deadline">
+      <h2>Deadline</h2>
+      <form class="task-form" data-section="deadline">
+        <input type="text" placeholder="Task name" required>
+        <input type="text" placeholder="Short description">
+        <select>
+          <option value="High">High Priority</option>
+          <option value="Medium">Medium Priority</option>
+          <option value="Low">Low Priority</option>
+        </select>
+        <input type="date" required>
+        <button type="submit">Add Task</button>
+      </form>
+      <ul class="task-list"></ul>
+    </div>
+
+    <!-- Miscellaneous -->
+    <div class="task-section" id="miscellaneous">
+      <h2>Miscellaneous</h2>
+      <form class="task-form" data-section="miscellaneous">
+        <input type="text" placeholder="Task name" required>
+        <input type="text" placeholder="Short description">
+        <select>
+          <option value="High">High Priority</option>
+          <option value="Medium">Medium Priority</option>
+          <option value="Low">Low Priority</option>
+        </select>
+        <input type="date" required>
+        <button type="submit">Add Task</button>
+      </form>
+      <ul class="task-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-top: 20px;
+  color: #ffd369;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.task-section {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  text-align: left;
+}
+
+.task-section h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #ffd369;
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.task-form input,
+.task-form select,
+.task-form button {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.9rem;
+}
+
+.task-form input,
+.task-form select {
+  background: #2b3a55;
+  color: #fff;
+}
+
+.task-form button {
+  background: #ffd369;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task-form button:hover {
+  background: #f6c338;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  background: #2b3a55;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.task-priority.High { color: #ff4d4d; font-weight: bold; }
+.task-priority.Medium { color: #f9a825; font-weight: bold; }
+.task-priority.Low { color: #4caf50; font-weight: bold; }
+
+.task-date {
+  font-size: 0.85rem;
+  color: #aaa;
+}
